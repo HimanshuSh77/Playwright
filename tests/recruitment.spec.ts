@@ -18,6 +18,7 @@ test.afterEach('Close Browser',async ({ page }) => {
    await page.close();
 });
 
+test.use({ storageState: 'C:/Users/himanshusharma01/PlaywrightAutomation/playwright/.auth/login.json' });
 
 test('Check Recruitment Functionality', async ({ page }) => {
 
@@ -53,7 +54,7 @@ test('Check Recruitment Functionality', async ({ page }) => {
   await page.waitForLoadState('load');
   await page.waitForTimeout(4000); // Waits for 4 seconds
   await recruitment.downloadResume();
-  await page.waitForTimeout(4000);
+  //await page.waitForTimeout(4000);
 
 });
 
